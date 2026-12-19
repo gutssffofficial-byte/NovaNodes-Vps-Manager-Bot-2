@@ -16,8 +16,8 @@ Fully automated Discord bot for managing LXC/LXD-based VPS containers — creati
 Clone the repo and run the installer as root:
 
 ```bash
-git clone <YOUR_REPO_URL>
-cd <YOUR_REPO_FOLDER>
+git clone https://github.com/gutssffofficial-byte/NovaNodes-Vps-Manager-Bot-2.git
+cd NovaNodes-Vps-Manager-Bot-2
 chmod +x install.sh
 sudo ./install.sh
 ```
